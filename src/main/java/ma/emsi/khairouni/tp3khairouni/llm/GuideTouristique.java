@@ -1,4 +1,4 @@
-package ma.emsi.elkholti.tp3khairouni.llm;
+package ma.emsi.khairouni.tp3khairouni.llm;
 
 import dev.langchain4j.service.SystemMessage;
 

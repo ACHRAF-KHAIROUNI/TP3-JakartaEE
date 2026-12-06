@@ -1,4 +1,4 @@
-package ma.emsi.elkholti.tp3khairouni.resource;
+package ma.emsi.khairouni.tp3khairouni.resource;
 
 
 import jakarta.inject.Inject;
@@ -8,7 +8,7 @@ import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.QueryParam;
 import jakarta.ws.rs.DefaultValue;
-import ma.emsi.elkholti.tp3khairouni.llm.LlmClientForGuideTouristique;
+import ma.emsi.khairouni.tp3khairouni.llm.LlmClientForGuideTouristique;
 
 @Path("/guide")
 public class GuideTouristiqueResource {

@@ -1,4 +1,4 @@
-package ma.emsi.elkholti.tp3khairouni;
+package ma.emsi.khairouni.tp3khairouni;
 
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.Path;
